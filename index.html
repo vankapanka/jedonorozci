@@ -3,33 +3,235 @@
 <head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
-  <title>Moje portfólio — začiatok</title>
-  <!-- Vzhľad stránky je v samostatnom súbore styles.css (vrstva CSS) -->
+  <meta name="description" content="Objavte certifikovaný a etický chov jednorožcov. Prezrite si katalóg sfarbení a dohodnite si osobnú obhliadku farmy.">
+  <meta name="theme-color" content="#fbf8ff">
+  <title>Farma jednorožcov — Jednorožci s. r. o.</title>
   <link rel="stylesheet" href="styles.css">
+  <script src="script.js" defer></script>
 </head>
 <body>
+  <a class="skip-link" href="#obsah">Preskočiť na obsah</a>
 
-  <main class="uvitanie">
-    <div class="emoji">👋</div>
-    <h1>Tu vznikne moje portfólio</h1>
-    <p class="podtext">
-      Toto je štartová stránka kurzu <strong>Tvorba webstránok</strong>.
-      Odteraz ju budeš meniť ty — s pomocou AI asistenta.
-    </p>
-
-    <div class="karta">
-      <p class="karta-nadpis">Ako začať:</p>
-      <ol>
-        <li>Otvor <strong>Copilot Chat</strong> (ikona Copilota vpravo) — sem píšeš, čo chceš vytvoriť.</li>
-        <li>Tento súbor <code>index.html</code> si pozri v <strong>živom náhľade</strong>: pravý klik naň → <em>Show Preview</em>.</li>
-        <li>Choď na <strong>Blok 7</strong> kurzu a postupuj podľa neho.</li>
-      </ol>
+  <header class="site-header">
+    <div class="header-inner">
+      <a class="brand" href="#domov" aria-label="Farma jednorožcov — domov">
+        <span class="brand-mark" aria-hidden="true">✦</span>
+        <span>Farma <strong>jednorožcov</strong></span>
+      </a>
+      <nav class="main-nav" aria-label="Hlavná navigácia">
+        <a href="#o-nas">O nás</a>
+        <a href="#katalog">Katalóg</a>
+        <a href="#blog">Magický blog</a>
+      </nav>
+      <a class="button button-small header-cta" href="#obhliadka">Dohodnúť obhliadku <span aria-hidden="true">↗</span></a>
     </div>
+  </header>
 
-    <p class="poznamka">
-      Keď spravíš prvú zmenu, tento text pokojne zmaž — je len na úvod.
-    </p>
+  <main id="obsah">
+    <section class="hero section-wrap" id="domov" aria-labelledby="hero-title">
+      <div class="hero-copy">
+        <p class="eyebrow"><span class="eyebrow-dot" aria-hidden="true"></span> Certifikovaný chov • s láskou a rešpektom</p>
+        <h1 id="hero-title">Objavte magický svet <em>eticky chovaných</em> jednorožcov</h1>
+        <p class="hero-lead">Za dúhou nájdete miesto, kde sa o každého jednorožca staráme s úctou. Vy si zatiaľ môžete v pokoji vybrať sfarbenie — a my vám ho bezpečne privezieme.</p>
+        <div class="hero-actions">
+          <a class="button" href="#obhliadka">Dohodnúť obhliadku <span aria-hidden="true">→</span></a>
+          <a class="text-link" href="#katalog">Preskúmať katalóg <span aria-hidden="true">↓</span></a>
+        </div>
+        <div class="hero-note">
+          <span class="note-icon" aria-hidden="true">✧</span>
+          <p><strong>Jediná certifikovaná farma svojho druhu</strong><br>Desať rokov skúseností a starostlivosti.</p>
+        </div>
+      </div>
+      <div class="hero-art" role="img" aria-label="Ilustrácia jednorožca v pastelovej dúhovej krajine">
+        <div class="art-sun"></div>
+        <span class="sparkle sparkle-one" aria-hidden="true">✦</span>
+        <span class="sparkle sparkle-two" aria-hidden="true">✧</span>
+        <span class="sparkle sparkle-three" aria-hidden="true">✦</span>
+        <div class="art-cloud cloud-one" aria-hidden="true"></div>
+        <div class="art-cloud cloud-two" aria-hidden="true"></div>
+        <div class="rainbow" aria-hidden="true"><div></div></div>
+        <div class="unicorn-figure" aria-hidden="true">🦄</div>
+        <div class="art-caption"><span class="caption-star" aria-hidden="true">✦</span><span>Každý príbeh sa začína dôverou</span></div>
+      </div>
+    </section>
+
+    <section class="trust-strip" aria-label="Naše hodnoty">
+      <div class="trust-inner">
+        <div><span class="trust-icon" aria-hidden="true">✧</span><span>Etický a certifikovaný chov</span></div>
+        <div><span class="trust-icon" aria-hidden="true">♡</span><span>Starostlivosť na prvom mieste</span></div>
+        <div><span class="trust-icon" aria-hidden="true">✦</span><span>Bezpečné doručenie až k vám</span></div>
+      </div>
+    </section>
+
+    <section class="section section-wrap about-section" id="o-nas" aria-labelledby="about-title">
+      <div class="section-heading">
+        <p class="eyebrow">Príbeh našej farmy</p>
+        <h2 id="about-title">Mágia, ktorá stojí na <em>dôvere</em></h2>
+      </div>
+      <div class="about-grid">
+        <div class="about-copy">
+          <p class="section-lead">Jednorožci s. r. o. sa už desať rokov starajú o chov, v ktorom má dobro každého zvieraťa vždy prednosť.</p>
+          <p>Naša farma leží na jedinom mieste, kde dúha začína. Návštevy preto plánujeme vopred — radi vám ukážeme naše zázemie, odpovieme na otázky a pomôžeme vybrať sfarbenie, ktoré vám prirastie k srdcu.</p>
+          <a class="text-link" href="#otazky">Odpovede na časté otázky <span aria-hidden="true">↓</span></a>
+        </div>
+        <div class="promise-card">
+          <span class="promise-icon" aria-hidden="true">✿</span>
+          <h3>Dobro na prvom mieste</h3>
+          <p>Certifikovaný chov, ohľaduplná starostlivosť a pokojné prostredie. Naše štandardy radi predstavíme aj osobne počas obhliadky.</p>
+          <span class="promise-signature">S láskou, tím farmy</span>
+        </div>
+      </div>
+      <div class="faq" id="otazky">
+        <h3>Časté otázky</h3>
+        <details>
+          <summary>Ako si môžem dohodnúť obhliadku farmy?</summary>
+          <p>Vyplňte formulár nižšie a navrhnite termín. Ozveme sa vám a spoločne dohodneme podrobnosti návštevy.</p>
+        </details>
+        <details>
+          <summary>Doručujete jednorožce aj mimo Dúhova?</summary>
+          <p>Áno. Prepravu zabezpečujeme vlastnými prostriedkami, aby bola pohodlná pre vás aj pre jednorožca. Konkrétne možnosti preberieme po vašom dopyte.</p>
+        </details>
+        <details>
+          <summary>Kde sa dozviem viac o starostlivosti?</summary>
+          <p>Začnite článkami v našom Magickom blogu. Pri obhliadke vám radi vysvetlíme aj každodennú starostlivosť.</p>
+        </details>
+      </div>
+    </section>
+
+    <section class="section catalog-section" id="katalog" aria-labelledby="catalog-title">
+      <div class="section-wrap">
+        <div class="section-heading centered">
+          <p class="eyebrow">Každý je originál</p>
+          <h2 id="catalog-title">Katalóg <em>sfarbení</em></h2>
+          <p class="section-lead">Vyberte si odtieň, ktorý vás osloví. Konečný výber s vami radi preberieme osobne.</p>
+        </div>
+        <h3 class="catalog-label"><span aria-hidden="true">✧</span> Sfarbenie srsti</h3>
+        <div class="catalog-grid">
+          <article class="color-card">
+            <div class="color-swatch coat-pearl" aria-hidden="true"><span>✦</span></div>
+            <div class="color-info"><h4>Perleťovo biela</h4><p>Jemný lesk, ktorý sa mení s každým lúčom.</p></div>
+          </article>
+          <article class="color-card">
+            <div class="color-swatch coat-midnight" aria-hidden="true"><span>✧</span></div>
+            <div class="color-info"><h4>Polnočná modrá</h4><p>Pokojná ako hviezdna obloha nad farmou.</p></div>
+          </article>
+          <article class="color-card">
+            <div class="color-swatch coat-pink" aria-hidden="true"><span>♡</span></div>
+            <div class="color-info"><h4>Pastelová ružová</h4><p>Hravý odtieň s nežným dúhovým odleskom.</p></div>
+          </article>
+        </div>
+        <h3 class="catalog-label horn-label"><span aria-hidden="true">✧</span> Sfarbenie rohu</h3>
+        <div class="catalog-grid">
+          <article class="color-card">
+            <div class="color-swatch horn-gold" aria-hidden="true"><span>✦</span></div>
+            <div class="color-info"><h4>Trblietavý zlatý</h4><p>Teplý zlatistý lesk pre výnimočné chvíle.</p></div>
+          </article>
+          <article class="color-card">
+            <div class="color-swatch horn-rainbow" aria-hidden="true"><span>✧</span></div>
+            <div class="color-info"><h4>Dúhový krištáľ</h4><p>Farebné odlesky, v ktorých sa ukrýva dúha.</p></div>
+          </article>
+          <article class="color-card">
+            <div class="color-swatch horn-silver" aria-hidden="true"><span>✦</span></div>
+            <div class="color-info"><h4>Strieborný neón</h4><p>Žiarivý strieborný tón s magickým nádychom.</p></div>
+          </article>
+        </div>
+        <div class="catalog-cta">
+          <p>Našli ste svoj odtieň? Zistite možnosti osobne.</p>
+          <a class="button button-light" href="#obhliadka">Vybrať termín obhliadky <span aria-hidden="true">→</span></a>
+        </div>
+      </div>
+    </section>
+
+    <section class="section section-wrap blog-section" id="blog" aria-labelledby="blog-title">
+      <div class="section-heading blog-heading">
+        <div>
+          <p class="eyebrow">Zápisky z farmy</p>
+          <h2 id="blog-title">Magický <em>blog</em></h2>
+        </div>
+        <p class="section-lead">Poznatky o starostlivosti, výžive a živote našich čarovných zverencov.</p>
+      </div>
+      <div class="blog-grid">
+        <article class="blog-card">
+          <div class="blog-art blog-art-care" aria-hidden="true"><span>✿</span></div>
+          <div class="blog-content">
+            <p class="blog-category">Starostlivosť <span>•</span> 4 min čítania</p>
+            <h3>Prvé dni v novom domove</h3>
+            <p>Pokoj, známe rituály a veľa trpezlivosti — tak sa začína každé dobré dobrodružstvo.</p>
+            <details><summary>Čítať článok</summary><p>Pripravte pokojné miesto, doprajte novému členovi rodiny čas na zoznámenie a zachovajte pravidelný režim. Každý jednorožec má svoju povahu; pozorujte jeho signály a pri otázkach sa obráťte na náš tím.</p></details>
+          </div>
+        </article>
+        <article class="blog-card">
+          <div class="blog-art blog-art-food" aria-hidden="true"><span>☼</span></div>
+          <div class="blog-content">
+            <p class="blog-category">Výživa <span>•</span> 3 min čítania</p>
+            <h3>Čo patrí na jednorožčí stôl?</h3>
+            <p>Každodenná strava je dôležitou súčasťou spokojného a zdravého života na farme.</p>
+            <details><summary>Čítať článok</summary><p>Základom je pestrá, čerstvá strava a prístup k čistej vode. Jedálniček prispôsobujeme potrebám konkrétneho jednorožca a nové dobroty zaraďujeme postupne. Pri individuálnom pláne vám poradíme počas obhliadky.</p></details>
+          </div>
+        </article>
+        <article class="blog-card">
+          <div class="blog-art blog-art-story" aria-hidden="true"><span>✦</span></div>
+          <div class="blog-content">
+            <p class="blog-category">Zo života farmy <span>•</span> 5 min čítania</p>
+            <h3>Ako sa začína dúha</h3>
+            <p>Malý príbeh o mieste, ktoré si na svoj domov vybrali aj naši jednorožci.</p>
+            <details><summary>Čítať článok</summary><p>Hovorí sa, že dúha sa začína tam, kde sa stretnú zvedavosť a láskavosť. Na našej farme sa každý deň presviedčame, že tie najkrajšie príbehy vznikajú trpezlivosťou, starostlivosťou a spoločným časom.</p></details>
+          </div>
+        </article>
+      </div>
+    </section>
+
+    <section class="inquiry-section" id="obhliadka" aria-labelledby="inquiry-title">
+      <div class="inquiry-wrap">
+        <div class="inquiry-copy">
+          <p class="eyebrow">Tešíme sa na vás</p>
+          <h2 id="inquiry-title">Príďte nás <em>navštíviť</em></h2>
+          <p>Vyplňte nezáväzný dopyt a navrhnite termín. Ozveme sa vám s ďalšími informáciami.</p>
+          <div class="inquiry-detail"><span aria-hidden="true">✧</span><span>Obhliadky plánujeme individuálne, aby sme každej návšteve dopriali pokoj a čas.</span></div>
+        </div>
+        <form class="inquiry-form" id="inquiry-form">
+          <div class="form-row">
+            <label for="full-name">Meno a priezvisko <span aria-hidden="true">*</span>
+              <input id="full-name" name="name" autocomplete="name" required>
+            </label>
+            <label for="email">E-mail <span aria-hidden="true">*</span>
+              <input id="email" name="email" type="email" autocomplete="email" required>
+            </label>
+          </div>
+          <div class="form-row">
+            <label for="coat">Zaujíma ma sfarbenie
+              <select id="coat" name="coat">
+                <option value="">Vyberte sfarbenie</option>
+                <option>Perleťovo biela</option>
+                <option>Polnočná modrá</option>
+                <option>Pastelová ružová</option>
+                <option>Trblietavý zlatý roh</option>
+                <option>Dúhový krištáľový roh</option>
+                <option>Strieborný neónový roh</option>
+                <option>Rád/rada sa poradím</option>
+              </select>
+            </label>
+            <label for="date">Preferovaný dátum
+              <input id="date" name="date" type="date">
+            </label>
+          </div>
+          <label for="note">Poznámka
+            <textarea id="note" name="note" rows="3" placeholder="Napíšte nám, čo by ste chceli vedieť…"></textarea>
+          </label>
+          <p class="form-notice">Toto je ukážkový formulár. Zadané údaje sa neodosielajú ani neukladajú.</p>
+          <button class="button form-submit" type="submit" disabled>Odoslať dopyt <span aria-hidden="true">→</span></button>
+          <p class="form-response" id="form-response" role="status" hidden></p>
+        </form>
+      </div>
+    </section>
   </main>
 
+  <footer class="site-footer">
+    <div class="footer-inner">
+      <a class="brand footer-brand" href="#domov"><span class="brand-mark" aria-hidden="true">✦</span><span>Farma <strong>jednorožcov</strong></span></a>
+      <p>Jednorožci s. r. o. <span aria-hidden="true">·</span> S láskou a rešpektom.</p>
+      <a href="#domov">Späť na začiatok ↑</a>
+    </div>
+  </footer>
 </body>
 </html>
