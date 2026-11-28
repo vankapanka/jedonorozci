@@ -143,11 +143,72 @@
           </article>
         </div>
         <div class="catalog-cta">
-          <p>Našli ste svoj odtieň? Zistite možnosti osobne.</p>
-          <a class="button button-light" href="#obhliadka">Vybrať termín obhliadky <span aria-hidden="true">→</span></a>
+          <p>Neviete sa rozhodnúť, ktorá kombinácia sa ku Vám hodí najviac? Spustite si kvíz!</p>
+          <button class="button button-light" id="open-color-quiz" type="button">Spustiť kvíz sfarbenia <span aria-hidden="true">→</span></button>
         </div>
       </div>
     </section>
+
+    <dialog class="color-quiz" id="color-quiz" aria-labelledby="quiz-title">
+      <button class="quiz-close" type="button" aria-label="Zavrieť kvíz">×</button>
+      <form id="quiz-form">
+        <p class="eyebrow" id="quiz-step">Otázka 1 z 5</p>
+        <h2 id="quiz-title">Aké je vaše magické sfarbenie?</h2>
+        <div class="quiz-questions">
+          <fieldset class="quiz-question" data-question="1">
+            <legend>1. Kedy máš najviac energie a najlepšie nápady?</legend>
+            <label><input type="radio" name="question-1" value="A" required><span>A) Neskorý večer a v noci, keď je ticho a celý svet spí.</span></label>
+            <label><input type="radio" name="question-1" value="B"><span>B) Cez deň, keď je plno slnka, akcie a spoločenských stretnutí.</span></label>
+            <label><input type="radio" name="question-1" value="C"><span>C) Ráno pri prvých lúčoch alebo pri tvorivej práci v pokoji.</span></label>
+          </fieldset>
+          <fieldset class="quiz-question" data-question="2" hidden>
+            <legend>2. Aký dar by ťa potešil najviac?</legend>
+            <label><input type="radio" name="question-2" value="A" required><span>A) Niečo netradičné, moderné alebo s futuristickým nádychom.</span></label>
+            <label><input type="radio" name="question-2" value="B"><span>B) Luxusný kúsok, ktorý žiari a okamžite pritiahne pozornosť.</span></label>
+            <label><input type="radio" name="question-2" value="C"><span>C) Originálny predmet, ktorý mení odtiene podľa toho, ako naň dopadá svetlo.</span></label>
+          </fieldset>
+          <fieldset class="quiz-question" data-question="3" hidden>
+            <legend>3. Ako najradšej oddychuješ?</legend>
+            <label><input type="radio" name="question-3" value="A" required><span>A) Pozorovaním hviezd, počúvaním hudby alebo premýšľaním o vesmíre.</span></label>
+            <label><input type="radio" name="question-3" value="B"><span>B) Na slnečnom mieste s priateľmi, pri dobrom jedle a smiechu.</span></label>
+            <label><input type="radio" name="question-3" value="C"><span>C) V rozkvitnutej záhrade, pri čítaní alebo pri umení.</span></label>
+          </fieldset>
+          <fieldset class="quiz-question" data-question="4" hidden>
+            <legend>4. Aký doplnok by ti najviac pristal?</legend>
+            <label><input type="radio" name="question-4" value="A" required><span>A) Výrazný kovový šperk so studeným, ostrým leskom.</span></label>
+            <label><input type="radio" name="question-4" value="B"><span>B) Zlatý náramok alebo prsteň s hrejivým odleskom.</span></label>
+            <label><input type="radio" name="question-4" value="C"><span>C) Opál alebo kryštál, v ktorom sa prelína viacero farieb naraz.</span></label>
+          </fieldset>
+          <fieldset class="quiz-question" data-question="5" hidden>
+            <legend>5. Aká je tvoja najväčšia silná stránka?</legend>
+            <label><input type="radio" name="question-5" value="A" required><span>A) Nezávislosť, ostrý úsudok a schopnosť vidieť veci inak než ostatní.</span></label>
+            <label><input type="radio" name="question-5" value="B"><span>B) Sebavedomie, šarm a schopnosť rozžiariť každú miestnosť.</span></label>
+            <label><input type="radio" name="question-5" value="C"><span>C) Empatia, fantázia a cit pre krásu a harmóniu.</span></label>
+          </fieldset>
+        </div>
+        <div class="quiz-actions">
+          <button class="button button-light" id="quiz-back" type="button" hidden>Späť</button>
+          <button class="button" id="quiz-next" type="button">Ďalej <span aria-hidden="true">→</span></button>
+        </div>
+        <div class="quiz-result" id="quiz-result" hidden>
+          <figure class="quiz-result-coat">
+            <img id="quiz-result-coat-image" src="" alt="">
+            <figcaption>Srsť</figcaption>
+          </figure>
+          <div class="quiz-result-copy">
+            <p class="eyebrow">Tvoje magické sfarbenie</p>
+            <h3 id="quiz-result-title"></h3>
+            <p id="quiz-result-text"></p>
+            <button class="button" id="quiz-choose" type="button">Vybrať toto sfarbenie <span aria-hidden="true">→</span></button>
+            <button class="button button-light" id="quiz-restart" type="button">Zahrať znova</button>
+          </div>
+          <figure class="quiz-result-horn">
+            <img id="quiz-result-horn-image" src="" alt="">
+            <figcaption>Roh</figcaption>
+          </figure>
+        </div>
+      </form>
+    </dialog>
 
     <section class="section section-wrap blog-section" id="blog" aria-labelledby="blog-title">
       <div class="section-heading blog-heading">
@@ -199,10 +260,10 @@
         <form class="inquiry-form" id="inquiry-form">
           <div class="form-row">
             <label for="full-name">Meno a priezvisko <span aria-hidden="true">*</span>
-              <input id="full-name" name="name" autocomplete="name" required>
+              <input id="full-name" name="name" autocomplete="name" placeholder="Napr. Anna Nováková" required>
             </label>
             <label for="email">E-mail <span aria-hidden="true">*</span>
-              <input id="email" name="email" type="email" autocomplete="email" required>
+              <input id="email" name="email" type="email" autocomplete="email" placeholder="napr. anna@example.sk" required>
             </label>
           </div>
           <div class="form-row form-row-three">
