@@ -656,10 +656,18 @@ h2 em {
 
 .color-swatch {
   position: relative;
+  width: 100%;
+  height: 150px;
   min-height: 150px;
   display: grid;
   overflow: hidden;
   place-items: center;
+  object-fit: cover;
+}
+
+.color-card > img.color-swatch::before,
+.color-card > img.color-swatch::after {
+  content: none;
 }
 
 .color-swatch::before,
