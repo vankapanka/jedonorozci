@@ -312,46 +312,65 @@ h2 em {
 
 .hero-art {
   position: relative;
+  width: min(475px, 100%);
+  aspect-ratio: 1;
   min-height: 475px;
-  overflow: hidden;
-  isolation: isolate;
-  border: 1px solid #f0e7f5;
-  border-radius: 48% 48% 1.5rem 1.5rem;
+  margin-inline: auto;
+  overflow: visible;
+  border: 8px solid rgb(255 255 255 / 88%);
+  border-radius: 50%;
   background: #f8f2ff url("img/unicornik.png") center / cover no-repeat;
+  box-shadow: 0 20px 45px rgb(111 75 133 / 14%);
 }
 
-.art-sun {
+.bubble {
   position: absolute;
-  top: 12%;
-  right: 12%;
-  width: 5.2rem;
-  height: 5.2rem;
+  z-index: 4;
   border-radius: 50%;
-  background: #fff3d4;
-  box-shadow: 0 0 70px 20px rgb(255 241 204 / 65%);
+  border: 2px solid rgb(168 132 199 / 18%);
+  background: rgb(255 255 255 / 72%);
+  box-shadow: inset 0 0 18px rgb(210 155 183 / 18%);
+}
+
+.bubble-one {
+  top: 4%;
+  right: -10%;
+  width: 4.5rem;
+  height: 4.5rem;
+}
+
+.bubble-two {
+  bottom: 9%;
+  left: -13%;
+  width: 3.2rem;
+  height: 3.2rem;
+}
+
+.bubble-three {
+  top: 34%;
+  right: -16%;
+  width: 2.2rem;
+  height: 2.2rem;
 }
 
 .rainbow {
   position: absolute;
-  right: -9%;
-  bottom: 13%;
-  left: -9%;
-  height: 65%;
+  z-index: 1;
+  right: -17%;
+  bottom: -8%;
+  width: 54%;
+  height: 25%;
   overflow: hidden;
   border-radius: 50% 50% 0 0;
-  background: linear-gradient(90deg, #f6cfe2 0 19%, #f8e3b5 19% 36%, #d7edce 36% 54%, #cde2f1 54% 72%, #ded1ef 72%);
-  opacity: 0.52;
+  background: linear-gradient(90deg, #e3c0ee 0 20%, #d7b5eb 20% 40%, #f3afd0 40% 60%, #bd8ed1 60% 80%, #c8a5df 80%);
+  transform: rotate(-8deg);
 }
 
 .rainbow div {
   position: absolute;
-  inset: 12% 9% -10%;
+  inset: 24% 14% -18%;
   border-radius: 50% 50% 0 0;
-  background: linear-gradient(90deg, #fdf7ff, #fffdfa 48%, #fff8f8);
-}
-
-.unicorn-figure {
-  display: none;
+  background: #fbf9fd;
 }
 
 .sparkle {
@@ -361,65 +380,53 @@ h2 em {
 }
 
 .sparkle-one {
-  top: 28%;
-  left: 18%;
+  top: 18%;
+  left: -13%;
+  color: #c697dc;
   font-size: 1.8rem;
 }
 
 .sparkle-two {
-  top: 18%;
-  left: 44%;
-  color: #d29bb7;
+  top: -7%;
+  left: 14%;
+  color: #d69ac2;
   font-size: 1.3rem;
 }
 
 .sparkle-three {
-  top: 48%;
-  right: 12%;
-  color: #d3a84f;
+  right: -8%;
+  bottom: 23%;
+  color: #b88bcf;
   font-size: 1.5rem;
+}
+
+.sparkle-four {
+  bottom: -7%;
+  left: 19%;
+  color: #df9bbb;
+  font-size: 1.25rem;
 }
 
 .art-cloud {
   position: absolute;
-  z-index: 2;
-  width: 8rem;
-  height: 2.4rem;
+  z-index: 3;
+  width: 5.5rem;
+  height: 1.6rem;
   border-radius: 50%;
-  background: rgb(255 255 255 / 75%);
+  background: rgb(255 255 255 / 82%);
   filter: blur(1px);
 }
 
 .cloud-one {
-  bottom: 19%;
-  left: 6%;
+  bottom: 10%;
+  left: -18%;
 }
 
 .cloud-two {
-  right: 4%;
-  bottom: 24%;
-  width: 6.5rem;
-  transform: scale(0.8);
-}
-
-.art-caption {
-  position: absolute;
-  z-index: 4;
-  right: 1.5rem;
-  bottom: 1.4rem;
-  left: 1.5rem;
-  display: flex;
-  justify-content: center;
-  gap: 0.5rem;
-  color: #5f4b73;
-  font-family: var(--serif);
-  font-size: 0.95rem;
-  font-style: italic;
-}
-
-.caption-star {
-  color: var(--purple);
-  font-style: normal;
+  top: 10%;
+  right: -16%;
+  width: 4.2rem;
+  transform: scale(0.7);
 }
 
 .trust-strip {
@@ -895,6 +902,10 @@ h2 em {
   gap: 1rem;
 }
 
+.form-row-three {
+  grid-template-columns: repeat(3, 1fr);
+}
+
 .inquiry-form label {
   display: block;
   margin-bottom: 1rem;
@@ -1012,10 +1023,6 @@ h2 em {
     min-height: 400px;
   }
 
-  .unicorn-figure {
-    top: 29%;
-  }
-
   .about-grid {
     gap: 3rem;
   }
@@ -1086,13 +1093,9 @@ h2 em {
   }
 
   .hero-art {
-    min-height: min(100vw, 430px);
-    border-radius: 45% 45% 1.2rem 1.2rem;
-  }
-
-  .unicorn-figure {
-    top: 25%;
-    font-size: clamp(9rem, 47vw, 15rem);
+    width: min(100%, 430px);
+    min-height: 0;
+    border-radius: 50%;
   }
 
   .trust-inner {
