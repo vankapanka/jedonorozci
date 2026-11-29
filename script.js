@@ -131,18 +131,6 @@ function openSelectedProfileInInquiry(profile) {
   coatSelect.value = profile.coat;
   hornSelect.value = profile.horn;
 
-  const inquiryForm = document.querySelector("#inquiry-form");
-  inquiryForm.classList.add("quiz-selection");
-
-  const existingSummary = inquiryForm.querySelector(".quiz-selection-summary");
-  if (existingSummary) existingSummary.remove();
-
-  const summary = document.createElement("p");
-  summary.className = "quiz-selection-summary";
-  summary.innerHTML =
-    `<strong>Vybraná kombinácia:</strong> ${profile.coat} + ${profile.horn}`;
-  inquiryForm.insertBefore(summary, inquiryForm.firstChild);
-
   quizDialog?.close();
   document.querySelector("#obhliadka")?.scrollIntoView({ behavior: "smooth", block: "start" });
   window.setTimeout(() => document.querySelector("#full-name")?.focus(), 500);

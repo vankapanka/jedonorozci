@@ -1100,30 +1100,6 @@ h2 em {
   outline: 3px solid rgb(168 132 199 / 18%);
 }
 
-.inquiry-form.quiz-selection .form-row-three,
-.inquiry-form.quiz-selection label[for="note"],
-.inquiry-form.quiz-selection .form-notice {
-  display: none;
-}
-
-.inquiry-form.quiz-selection input {
-  border-color: #a884c7;
-  box-shadow: 0 0 0 3px rgb(168 132 199 / 12%);
-}
-
-.inquiry-form.quiz-selection input::placeholder {
-  color: #9a8da4;
-}
-
-.quiz-selection-summary {
-  margin: 0 0 1rem;
-  padding: 0.85rem 1rem;
-  border: 1px solid #d9c5e7;
-  border-radius: 0.55rem;
-  background: #f4edfa;
-  color: var(--purple-dark);
-  font-size: 0.88rem;
-}
 
 .form-notice {
   margin: 0 0 1rem;
