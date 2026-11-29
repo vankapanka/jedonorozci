@@ -557,6 +557,15 @@ h2 em {
   font-weight: 500;
 }
 
+.faq-category {
+  margin: 1.8rem 0 0.35rem;
+  color: var(--purple-dark);
+  font-size: 0.78rem;
+  font-weight: 750;
+  letter-spacing: 0.08em;
+  text-transform: uppercase;
+}
+
 .faq details {
   border-bottom: 1px solid var(--line);
 }
