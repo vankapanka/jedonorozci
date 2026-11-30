@@ -676,6 +676,7 @@ h2 em {
 .catalog-grid {
   display: grid;
   grid-template-columns: repeat(3, minmax(0, 1fr));
+  align-items: start;
   gap: 1.25rem;
 }
 
@@ -685,10 +686,11 @@ h2 em {
   border-radius: 0.9rem;
   background: #fff;
   box-shadow: 0 8px 24px rgb(65 45 83 / 4%);
-  transition: transform 180ms ease, box-shadow 180ms ease;
+  transition: transform 180ms ease, border-color 180ms ease, box-shadow 180ms ease, background 180ms ease;
 }
 
-.color-card:hover {
+.color-card:hover,
+.color-card:focus-within {
   transform: translateY(-3px);
   box-shadow: 0 14px 28px rgb(65 45 83 / 8%);
 }
@@ -756,20 +758,40 @@ h2 em {
 }
 
 .color-info {
-  padding: 1.1rem 1.2rem 1.2rem;
+  min-height: 4.15rem;
+  padding: 0.9rem 1.2rem;
+  transition: min-height 180ms ease, padding 180ms ease;
 }
 
 .color-info h4 {
-  margin-bottom: 0.35rem;
+  margin: 0;
   font-family: var(--serif);
-  font-size: 1.15rem;
+  font-size: 1.25rem;
   font-weight: 500;
 }
 
 .color-info p {
+  max-height: 0;
   margin: 0;
+  overflow: hidden;
   color: var(--muted);
-  font-size: 0.84rem;
+  font-size: 0.96rem;
+  line-height: 1.35;
+  opacity: 0;
+  transition: max-height 180ms ease, margin 180ms ease, opacity 180ms ease;
+}
+
+.color-card:hover .color-info,
+.color-card:focus-within .color-info {
+  min-height: 6.2rem;
+  padding-top: 1.05rem;
+}
+
+.color-card:hover .color-info p,
+.color-card:focus-within .color-info p {
+  max-height: 3.5rem;
+  margin-top: 0.45rem;
+  opacity: 1;
 }
 
 .catalog-cta {
