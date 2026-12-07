@@ -24,7 +24,9 @@
       <nav class="main-nav" aria-label="Hlavná navigácia">
         <a href="katalog.html" aria-current="page">Katalóg</a>
         <a href="o-nas.html">O nás</a>
+        <a href="blog.html">Magický blog</a>
         <a href="faq.html">FAQ</a>
+        <a href="profil.html">Prihlásiť sa</a>
       </nav>
       <a class="button button-small header-cta" href="obhliadka.html">Dohodnúť obhliadku <span aria-hidden="true">↗</span></a>
     </div>
@@ -39,34 +41,36 @@
         </div>
         <h2 class="catalog-label"><span aria-hidden="true">★</span> Sfarbenie srsti</h2>
         <div class="catalog-grid">
-          <article class="color-card" tabindex="0">
+          <article class="color-card" id="coat-pearl" tabindex="0">
             <img class="color-swatch coat-pearl" src="img/white.jpg" alt="Ukážka perleťovo bieleho sfarbenia srsti">
-            <div class="color-info"><h4>Perleťovo biela</h4><p>Jemný lesk, ktorý sa mení s každým lúčom.</p></div>
+            <div class="color-info"><h4>Perleťovo biela</h4><p>Jemný lesk, ktorý sa mení s každým lúčom.</p><button class="color-favorite" type="button" data-favorite-id="coat-pearl" data-favorite-label="Srsť — Perleťovo biela" aria-pressed="false">♡ Pridať medzi obľúbené</button></div>
           </article>
-          <article class="color-card" tabindex="0">
+          <article class="color-card" id="coat-midnight" tabindex="0">
             <img class="color-swatch coat-midnight" src="img/blue.jpg" alt="Ukážka polnočnej modrej srsti">
-            <div class="color-info"><h4>Polnočná modrá</h4><p>Pokojná ako hviezdna obloha nad farmou.</p></div>
+            <div class="color-info"><h4>Polnočná modrá</h4><p>Pokojná ako hviezdna obloha nad farmou.</p><button class="color-favorite" type="button" data-favorite-id="coat-midnight" data-favorite-label="Srsť — Polnočná modrá" aria-pressed="false">♡ Pridať medzi obľúbené</button></div>
           </article>
-          <article class="color-card" tabindex="0">
+          <article class="color-card" id="coat-pink" tabindex="0">
             <img class="color-swatch coat-pink" src="img/pink.jpg" alt="Ukážka pastelovo ružovej srsti">
-            <div class="color-info"><h4>Pastelová ružová</h4><p>Hravý odtieň s nežným dúhovým odleskom.</p></div>
+            <div class="color-info"><h4>Pastelová ružová</h4><p>Hravý odtieň s nežným dúhovým odleskom.</p><button class="color-favorite" type="button" data-favorite-id="coat-pink" data-favorite-label="Srsť — Pastelová ružová" aria-pressed="false">♡ Pridať medzi obľúbené</button></div>
           </article>
         </div>
         <h2 class="catalog-label horn-label"><span aria-hidden="true">★</span> Sfarbenie rohu</h2>
         <div class="catalog-grid">
-          <article class="color-card" tabindex="0">
+          <article class="color-card" id="horn-gold" tabindex="0">
             <img class="color-swatch horn-gold" src="img/gold.jpg" alt="Ukážka trblietavého zlatého rohu">
-            <div class="color-info"><h4>Trblietavý zlatý</h4><p>Teplý zlatistý lesk pre výnimočné chvíle.</p></div>
+            <div class="color-info"><h4>Trblietavý zlatý</h4><p>Teplý zlatistý lesk pre výnimočné chvíle.</p><button class="color-favorite" type="button" data-favorite-id="horn-gold" data-favorite-label="Roh — Trblietavý zlatý" aria-pressed="false">♡ Pridať medzi obľúbené</button></div>
           </article>
-          <article class="color-card" tabindex="0">
+          <article class="color-card" id="horn-rainbow" tabindex="0">
             <img class="color-swatch horn-rainbow" src="img/rainbow.jpg" alt="Ukážka dúhového krištáľového rohu">
-            <div class="color-info"><h4>Dúhový krištáľ</h4><p>Farebné odlesky, v ktorých sa ukrýva dúha.</p></div>
+            <div class="color-info"><h4>Dúhový krištáľ</h4><p>Farebné odlesky, v ktorých sa ukrýva dúha.</p><button class="color-favorite" type="button" data-favorite-id="horn-rainbow" data-favorite-label="Roh — Dúhový krištáľ" aria-pressed="false">♡ Pridať medzi obľúbené</button></div>
           </article>
-          <article class="color-card" tabindex="0">
+          <article class="color-card" id="horn-silver" tabindex="0">
             <img class="color-swatch horn-silver" src="img/silver.jpg" alt="Ukážka strieborného neónového rohu">
-            <div class="color-info"><h4>Strieborný neón</h4><p>Žiarivý strieborný tón s magickým nádychom.</p></div>
+            <div class="color-info"><h4>Strieborný neón</h4><p>Žiarivý strieborný tón s magickým nádychom.</p><button class="color-favorite" type="button" data-favorite-id="horn-silver" data-favorite-label="Roh — Strieborný neón" aria-pressed="false">♡ Pridať medzi obľúbené</button></div>
           </article>
         </div>
+        <p class="favorite-status" id="favorite-status" role="status" aria-live="polite"></p>
+        <a class="favorite-login-link" id="favorite-login-link" href="profil.html" hidden>Prihláste sa do ukážkového profilu, aby ste si mohli ukladať obľúbené sfarbenia.</a>
         <div class="catalog-cta">
           <p>Neviete sa rozhodnúť, ktorá kombinácia sa ku vám hodí najviac? Spustite si kvíz!</p>
           <button class="button button-light" id="open-color-quiz" type="button">Spustiť kvíz sfarbenia <span aria-hidden="true">→</span></button>

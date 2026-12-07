@@ -1,0 +1,229 @@
+<!doctype html>
+<html lang="sk">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="Zápisníky chovateľov z Dúhova pri Tisovci: tipy na starostlivosť, príbehy jednorožcov a magické legendy.">
+  <meta name="theme-color" content="#fbf8ff">
+  <title>Magický blog z rezervácie — Magická farma</title>
+  <link rel="icon" type="image/svg+xml" href="img/favicon.svg">
+  <link rel="stylesheet" href="styles.css">
+  <script src="script.js" defer></script>
+</head>
+<body class="blog-page">
+  <a class="skip-link" href="#obsah">Preskočiť na obsah</a>
+  <aside class="project-banner" aria-label="Upozornenie o študentskom projekte">
+    Toto je iba študentský projekt, všetko je vymyslené
+  </aside>
+  <header class="site-header">
+    <div class="header-inner">
+      <a class="brand" href="index.html" aria-label="Magická farma — domov">
+        <span class="brand-mark" aria-hidden="true">🦄</span>
+        <span>Magická <strong>farma</strong></span>
+      </a>
+      <nav class="main-nav" aria-label="Hlavná navigácia">
+        <a href="katalog.html">Katalóg</a>
+        <a href="o-nas.html">O nás</a>
+        <a href="blog.html" aria-current="page">Magický blog</a>
+        <a href="faq.html">FAQ</a>
+        <a href="profil.html">Prihlásiť sa</a>
+      </nav>
+      <a class="button button-small header-cta" href="obhliadka.html">Dohodnúť obhliadku <span aria-hidden="true">↗</span></a>
+    </div>
+  </header>
+  <main id="obsah">
+    <section class="section section-wrap magic-blog" aria-labelledby="blog-title">
+      <div class="section-heading blog-heading">
+        <div>
+          <p class="eyebrow">Príbehy z našej rezervácie</p>
+          <h1 id="blog-title">Magický blog z rezervácie</h1>
+        </div>
+        <p class="section-lead">Zápisníky chovateľov z Dúhova pri Tisovci – tipy na starostlivosť, príbehy jednotlivých druhov a tajomstvá zo sveta jednorožcov.</p>
+      </div>
+
+      <div class="blog-tools">
+        <div class="blog-filters" role="group" aria-label="Filtrovať články podľa kategórie">
+          <button class="blog-filter is-active" type="button" data-filter="all" aria-pressed="true">Všetko</button>
+          <button class="blog-filter" type="button" data-filter="journal" aria-pressed="false">Denník chovateľa</button>
+          <button class="blog-filter" type="button" data-filter="encyclopedia" aria-pressed="false">Encyklopédia druhov</button>
+          <button class="blog-filter" type="button" data-filter="legends" aria-pressed="false">Magické legendy</button>
+        </div>
+        <a class="button button-light" href="#napisat-clanok">Napísať článok <span aria-hidden="true">↓</span></a>
+      </div>
+
+      <p class="blog-status" id="blog-status" role="status" aria-live="polite"></p>
+      <div class="blog-layout">
+        <nav class="blog-article-list" id="blog-posts" aria-label="Zoznam článkov">
+          <button class="blog-article-link is-active" type="button" data-category="journal" data-article="article-1" aria-current="true">
+            <span class="blog-category">Denník chovateľa</span>
+            <span class="blog-article-link-title">Ako udržať strieborný neónový roh žiarivý aj počas zamračených dní</span>
+          </button>
+          <button class="blog-article-link" type="button" data-category="encyclopedia" data-article="article-2" aria-current="false">
+            <span class="blog-category">Encyklopédia druhov</span>
+            <span class="blog-article-link-title">Tajomstvo slnečného zlatého jednorožca: Prečo miluje smiech a slnko?</span>
+          </button>
+          <button class="blog-article-link" type="button" data-category="legends" data-article="article-3" aria-current="false">
+            <span class="blog-category">Magické legendy</span>
+            <span class="blog-article-link-title">Prečo dúhový kryštál žiari inak u každého, kto sa naň pozrie?</span>
+          </button>
+          <button class="blog-article-link" type="button" data-category="journal" data-article="article-4" aria-current="false">
+            <span class="blog-category">Denník chovateľa</span>
+            <span class="blog-article-link-title">Ako pripraviť dvor alebo záhradu na príchod prvého jednorožca</span>
+          </button>
+          <button class="blog-article-link" type="button" data-category="encyclopedia" data-article="article-5" aria-current="false">
+            <span class="blog-category">Encyklopédia druhov</span>
+            <span class="blog-article-link-title">Perleťovo ružová vs. pastelová ružová: Aký je medzi nimi rozdiel?</span>
+          </button>
+          <button class="blog-article-link" type="button" data-category="legends" data-article="article-6" aria-current="false">
+            <span class="blog-category">Magické legendy</span>
+            <span class="blog-article-link-title">Prečo sa naša rezervácia ukrýva práve v okolí Tisovca</span>
+          </button>
+          <button class="blog-article-link" type="button" data-category="journal" data-article="article-7" aria-current="false">
+            <span class="blog-category">Denník chovateľa</span>
+            <span class="blog-article-link-title">5 znakov, že si vás váš jednorožec skutočne obľúbil</span>
+          </button>
+        </nav>
+        <article class="article-reader" id="article-reader" aria-live="polite">
+          <p class="blog-category" id="article-category">Denník chovateľa</p>
+          <h2 id="article-reader-title">Ako udržať strieborný neónový roh žiarivý aj počas zamračených dní</h2>
+          <div class="article-detail" id="article-detail">
+            <p>Keď sa nad Tisovcom zatiahne obloha a dni sú krátke, mnohí noví chovatelia si všimnú, že roh polnočného jednorožca svieti o čosi jemnejšie než zvyčajne. Neznamená to, že by stratil svoju silu – strieborný neón jednoducho reaguje na svetelnú rovnováhu okolia.</p>
+            <ul>
+              <li><strong>Doprajte mu večernú prechádzku:</strong> Polnočná modrá srsť a strieborný roh najlepšie ožívajú za šera, keď sa rozsvietia prvé hviezdy alebo jemné lampáše na dvore.</li>
+              <li><strong>Nezabúdajte na čistú vodu:</strong> Pramenitá voda a štipka hviezdneho prachu pomáhajú udržať roh jasný, nech je vonku hmla alebo dážď.</li>
+              <li><strong>Nechajte mu čas na ticho:</strong> Tieto jednorožce nemajú rady zhon. Po pokojnom oddychu zažiari ich neónový odlesk znova naplno.</li>
+            </ul>
+            <blockquote><strong>Tip z rezervácie:</strong> Ak máte pocit, že roh pôsobí unavene, položte jednorožcovi do blízkosti kúsok tmavého kremeňa a doprajte mu polhodinu ticha bez obrazoviek.</blockquote>
+            <p><strong>Neviete, či je pre vás nočný typ ten pravý?</strong> Urobte si náš <a href="katalog.html">magický kvíz</a> alebo si pozrite <a href="katalog.html">katalóg</a>.</p>
+          </div>
+        </article>
+      </div>
+      <p class="blog-empty" id="blog-empty" hidden>V tejto kategórii zatiaľ nie sú žiadne články.</p>
+    </section>
+
+    <section class="section write-blog-section" id="napisat-clanok" aria-labelledby="write-blog-title">
+      <div class="write-blog-wrap">
+        <div class="section-heading">
+          <p class="eyebrow">Podeľte sa o svoj príbeh</p>
+          <h2 id="write-blog-title">Napísať <em>článok</em></h2>
+          <p class="section-lead">Pridajte vlastný zápis z rezervácie. Po uložení sa zobrazí medzi článkami a zostane uložený v tomto prehliadači.</p>
+        </div>
+        <p class="local-storage-notice">Toto je ukážková stránka bez servera. Váš článok sa uloží iba v tomto prehliadači a nebude viditeľný ostatným návštevníkom.</p>
+        <div class="blog-login-gate" id="blog-login-gate">
+          <div class="blog-login-copy">
+            <h3>Chcete pridať vlastný článok?</h3>
+            <p>Najprv sa prihláste do svojho ukážkového profilu. Po prihlásení sa tu sprístupní formulár na písanie.</p>
+          </div>
+          <a class="button" href="profil.html">Prihlásiť sa <span aria-hidden="true">→</span></a>
+        </div>
+        <form class="write-blog-form" id="write-blog-form" hidden>
+          <label for="post-title">Názov článku <span aria-hidden="true">*</span>
+            <input id="post-title" name="title" maxlength="120" required>
+          </label>
+          <label for="post-category">Kategória <span aria-hidden="true">*</span>
+            <select id="post-category" name="category" required>
+              <option value="journal">Denník chovateľa</option>
+              <option value="encyclopedia">Encyklopédia druhov</option>
+              <option value="legends">Magické legendy</option>
+            </select>
+          </label>
+          <label for="post-excerpt">Krátky úryvok <span aria-hidden="true">*</span>
+            <textarea id="post-excerpt" name="excerpt" rows="2" maxlength="240" required></textarea>
+          </label>
+          <label for="post-body">Text článku <span aria-hidden="true">*</span>
+            <textarea id="post-body" name="body" rows="8" required></textarea>
+          </label>
+          <label for="post-tip">Tip z rezervácie
+            <textarea id="post-tip" name="tip" rows="3" maxlength="600"></textarea>
+          </label>
+          <button class="button" type="submit">Uložiť článok <span aria-hidden="true">→</span></button>
+          <p class="blog-form-status" id="blog-form-status" role="status" aria-live="polite"></p>
+        </form>
+      </div>
+    </section>
+
+    <template id="article-1">
+      <p>Keď sa nad Tisovcom zatiahne obloha a dni sú krátke, mnohí noví chovatelia si všimnú, že roh polnočného jednorožca svieti o čosi jemnejšie než zvyčajne. Neznamená to, že by stratil svoju silu – strieborný neón jednoducho reaguje na svetelnú rovnováhu okolia.</p>
+      <ul>
+        <li><strong>Doprajte mu večernú prechádzku:</strong> Polnočná modrá srsť a strieborný roh najlepšie ožívajú za šera, keď sa rozsvietia prvé hviezdy alebo jemné lampáše na dvore.</li>
+        <li><strong>Nezabúdajte na čistú vodu:</strong> Pramenitá voda a štipka hviezdneho prachu pomáhajú udržať roh jasný, nech je vonku hmla alebo dážď.</li>
+        <li><strong>Nechajte mu čas na ticho:</strong> Tieto jednorožce nemajú rady zhon. Po pokojnom oddychu zažiari ich neónový odlesk znova naplno.</li>
+      </ul>
+      <blockquote><strong>Tip z rezervácie:</strong> Ak máte pocit, že roh pôsobí unavene, položte jednorožcovi do blízkosti kúsok tmavého kremeňa a doprajte mu polhodinu ticha bez obrazoviek.</blockquote>
+      <p><strong>Neviete, či je pre vás nočný typ ten pravý?</strong> Urobte si náš <a href="katalog.html">magický kvíz</a> alebo si pozrite <a href="katalog.html">katalóg</a>.</p>
+    </template>
+    <template id="article-2">
+      <p>Medzi najobľúbenejších obyvateľov našej farmy patrí jednorožec s pastelovo ružovou srsťou a trblietavým zlatým rohom. Na rozdiel od tajuplných nočných typov je to spoločník, ktorého je ťažké prehliadnuť.</p>
+      <p>Pastelová ružová v ňom spája jemnosť s hravosťou, zatiaľ čo zlatý roh zachytáva slnečné lúče a premieňa ich na príjemnú, povzbudivú atmosféru. Pri tomto druhu sa najčastejšie smejú aj návštevníci, ktorí prišli na obhliadku len zo zvedavosti.</p>
+      <ul>
+        <li><strong>Komu sadne najlepšie:</strong> Ľuďom, ktorí majú radi pohyb, spoločnosť, dobré nápady a radi spájajú okolie.</li>
+        <li><strong>Obľúbená pochúťka:</strong> Chrumkavé jablká, lúčne kvety a ranné slnko na otvorenej lúke.</li>
+        <li><strong>Typický znak:</strong> Keď má dobrú náladu, zlatý roh vracia jemné teplé odlesky na trávu okolo neho.</li>
+      </ul>
+      <blockquote><strong>Tip z rezervácie:</strong> Slnečný zlatý jednorožec sa rýchlo spriatelí s novými ľuďmi, no aj on potrebuje na konci dňa pokojný kút na oddych.</blockquote>
+      <p>Pozrite si ho bližšie v <a href="katalog.html">katalógu</a> alebo sa zastavte na obhliadke v <a href="o-nas.html">Dúhovo - Tisovec</a>.</p>
+    </template>
+    <template id="article-3">
+      <p>Všetci poznáme príbehy o tom, že kryštál dokáže lámať svetlo do celého spektra farieb. U perleťovo ružového jednorožca s dúhovým kryštálovým rohom to však platí ešte o niečo zaujímavejšie: farby, ktoré v rohu vyniknú najviac, často ladia s aktuálnou náladou a vnímavosťou človeka, ktorý sa pozerá.</p>
+      <p>Podľa starých zápiskov z našej rezervácie vzniká toto sfarbenie tam, kde sa stretáva jemná ranná rosa s prvými lúčmi slnka. Perleťová srsť dodáva celému vzhľadu pokoj a eleganciu, zatiaľ čo kryštálový roh pripomína, že aj protiklady môžu tvoriť harmonický celok.</p>
+      <ul>
+        <li><strong>Kedy žiari najpestrejšie:</strong> Pri tvorivej práci, prechádzkach v prírode alebo vtedy, keď si doprajete chvíľu na premýšľanie.</li>
+        <li><strong>Čo mu robí radosť:</strong> Pokojné prostredie, citlivý prístup a rešpekt k jeho tempu.</li>
+      </ul>
+      <blockquote><strong>Tip z rezervácie:</strong> Ak sa vám pri pohľade na dúhový kryštál zdá, že v ňom zakaždým vidíte trochu iný odtieň, nie je to len optický klam – je to súčasť jeho čara.</blockquote>
+      <p>Zistite v našom <a href="katalog.html">kvíze</a>, či je kryštálový dúhový jednorožec vaším dokonalým parťákom.</p>
+    </template>
+    <template id="article-4">
+      <p>Príchod nového jednorožca je veľký zážitok, no pred prvým krokom z dúhového portálu sa oplatí pripraviť mu bezpečné a príjemné prostredie. Nemusíte vlastniť obrovské panstvo – dôležitejšia než rozloha je čistota, pokoj a pár drobných detailov.</p>
+      <ul>
+        <li><strong>Zabezpečte pokojný kút na oddych:</strong> Vyberte miesto v tieni stromov alebo pri záhone kvetov, kde nebude rušený hlukom z ulice.</li>
+        <li><strong>Pripravte misku s čerstvou vodou:</strong> Najlepšie z keramiky alebo kameňa, pretože kov môže narúšať jemný magnetizmus ich rohu.</li>
+        <li><strong>Odstráňte ostré predmety a plasty:</strong> Jednorožce sú zvedavé a rady skúmajú okolie, preto by mal byť výbeh bezpečný a prírodný.</li>
+      </ul>
+      <blockquote><strong>Tip z rezervácie:</strong> Prvý večer po príchode nechajte jednorožcovi priestor, aby si nové miesto sám preskúmal. Dôvera sa buduje postupne a bez zbytočného zhonu.</blockquote>
+      <p>Máte už vybratý druh, alebo si chcete najprv dohodnúť <a href="obhliadka.html">osobnú obhliadku v Dúhovo - Tisovec</a>?</p>
+    </template>
+    <template id="article-5">
+      <p>Na prvý pohľad sa môžu zdať veľmi podobné, no pri bližšom stretnutí na našich lúkach hneď spoznáte, že každý z týchto dvoch odtieňov nesie celkom inú povahu aj energiu.</p>
+      <p><strong>Pastelová ružová</strong> pôsobí sviežo, hravo a optimisticky. Jednorožce s touto srsťou milujú pohyb, slnečné popoludnia a spoločnosť ľudí. Naopak, <strong>perleťovo ružová</strong> má jemný mesačný lesk, pôsobí pokojnejšie, vznešenejšie a najlepšie sa cíti pri tichých rozhovoroch, čítaní alebo prechádzkach pri západe slnka.</p>
+      <ul>
+        <li><strong>Pastelová ružová:</strong> Ideálna pre aktívnych ľudí, ktorí hľadajú veselého a spoločenského parťáka.</li>
+        <li><strong>Perleťovo ružová:</strong> Skvelá voľba pre tvorivé duše, snílkov a tých, ktorí hľadajú harmóniu.</li>
+        <li><strong>Spoločný znak:</strong> Oba druhy sú mimoriadne láskavé a rýchlo si vytvárajú silné puto so svojím majiteľom.</li>
+      </ul>
+      <blockquote><strong>Tip z rezervácie:</strong> Ak sa neviete rozhodnúť medzi týmito dvoma sfarbeniami, všimnite si, ktoré z nich vás priťahuje viac pri dennom svetle a ktoré podvečer.</blockquote>
+      <p>Stále váhate? Náš <a href="katalog.html">5-otázkový kvíz</a> vám okamžite napovie, ktorý odtieň patrí k vám.</p>
+    </template>
+    <template id="article-6">
+      <p>Nie je náhoda, že hlavná stanica Magickej farmy vznikla práve v oblasti <strong>Dúhovo - Tisovec</strong>. Staré chovateľské záznamy hovoria, že kopce a čisté horské doliny v okolí Rimavskej Soboty vytvárajú prirodzenú ochranu pred ruchom moderného sveta.</p>
+      <p>Ranné hmly v dolinách sa tu často stretávajú s prvými slnečnými lúčmi, čo vytvára ideálne podmienky pre vznik dúhových mostov a pokojný vývoj mladých jednorožcov. Navyše, miestna príroda ponúka presne tie byliny a pramenitú vodu, ktoré udržiavajú ich srsť hebkú a lesklú bez akejkoľvek chémie.</p>
+      <ul>
+        <li><strong>Čistý vzduch a ticho:</strong> Jednorožce tu vyrastajú bez stresu na otvorených lúkach.</li>
+        <li><strong>Prirodzené dúhové koridory:</strong> Vďaka nim dokážeme bezpečne dopraviť jednorožca do akéhokoľvek kúta krajiny.</li>
+        <li><strong>Osobný prístup:</strong> Každého obyvateľa farmy poznáme po mene aj podľa jeho obľúbených zvykov.</li>
+      </ul>
+      <blockquote><strong>Tip z rezervácie:</strong> Pri návšteve našej rezervácie si nezabudnite vziať pohodlnú obuv – najlepšie lúky s polnočnými a kryštálovými jednorožcami ležia kúsok nad dolinou.</blockquote>
+      <p>Chceli by ste sa prísť pozrieť osobne? <a href="obhliadka.html">Dohodnite si obhliadku</a>.</p>
+    </template>
+    <template id="article-7">
+      <p>Jednorožce nerozprávajú ľudskou rečou, no ich správanie hovorí za všetko. Ak si všimnete tieto signály, máte istotu, že ste si získali jeho plnú dôveru:</p>
+      <ol>
+        <li><strong>Jemné rozžiarenie rohu pri vašom príchode</strong> – roh reaguje na radosť a pokoj, ktorý z vás cíti.</li>
+        <li><strong>Sklonenie hlavy pri česaní hrivy</strong> – znak absolútneho uvoľnenia a bezpečia.</li>
+        <li><strong>Následovanie na prechádzke bez vodidla</strong> – ide vedľa vás dobrovoľne, pretože chce byť vo vašej blízkosti.</li>
+        <li><strong>Tiché odfrknutie pri západe slnka</strong> – takto dávajú najavo spokojnosť po peknom dni.</li>
+        <li><strong>Zdieľanie obľúbeného miesta na lúke</strong> – ak si ľahne blízko vás, berie vás ako súčasť svojej rodiny.</li>
+      </ol>
+      <blockquote><strong>Tip z rezervácie:</strong> Najlepším darčekom pre každého jednorožca nie je drahý doplnok, ale pravidelný čas, ktorý mu venujete bez ponáhľania.</blockquote>
+      <p>Prečítajte si aj naše <a href="faq.html">často kladené otázky</a>, kde nájdete odpovede o kŕmení, certifikátoch aj doručení.</p>
+    </template>
+  </main>
+  <footer class="site-footer">
+    <div class="footer-inner">
+      <a class="brand footer-brand" href="index.html"><span class="brand-mark" aria-hidden="true">🦄</span><span>Magická <strong>farma</strong></span></a>
+      <p>Študentský projekt — všetko je vymyslené <span aria-hidden="true">·</span> Jednorožci s. r. o. <span aria-hidden="true">·</span> Dúhovo - Tisovec, 980 61 Rimavská Sobota</p>
+      <a href="#obsah">Späť na začiatok ↑</a>
+    </div>
+  </footer>
+</body>
+</html>

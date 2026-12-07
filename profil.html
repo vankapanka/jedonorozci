@@ -1,0 +1,85 @@
+<!doctype html>
+<html lang="sk">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="Ukážkový profil s obľúbenými sfarbeniami a odoslanými dopytmi.">
+  <meta name="theme-color" content="#fbf8ff">
+  <title>Profil — Magická farma</title>
+  <link rel="icon" type="image/svg+xml" href="img/favicon.svg">
+  <link rel="stylesheet" href="styles.css">
+  <script src="script.js" defer></script>
+</head>
+<body>
+  <a class="skip-link" href="#obsah">Preskočiť na obsah</a>
+  <aside class="project-banner" aria-label="Upozornenie o študentskom projekte">
+    Toto je iba študentský projekt, všetko je vymyslené
+  </aside>
+  <header class="site-header">
+    <div class="header-inner">
+      <a class="brand" href="index.html" aria-label="Magická farma — domov">
+        <span class="brand-mark" aria-hidden="true">🦄</span>
+        <span>Magická <strong>farma</strong></span>
+      </a>
+      <nav class="main-nav" aria-label="Hlavná navigácia">
+        <a href="katalog.html">Katalóg</a>
+        <a href="o-nas.html">O nás</a>
+        <a href="blog.html">Magický blog</a>
+        <a href="faq.html">FAQ</a>
+        <a href="profil.html" aria-current="page">Prihlásiť sa</a>
+      </nav>
+      <a class="button button-small header-cta" href="obhliadka.html">Dohodnúť obhliadku <span aria-hidden="true">↗</span></a>
+    </div>
+  </header>
+  <main id="obsah">
+    <section class="section profile-section" aria-labelledby="profile-title">
+      <div class="profile-wrap">
+        <div class="section-heading">
+          <p class="eyebrow">Váš osobný priestor</p>
+          <h1 id="profile-title">Môj <em>profil</em></h1>
+          <p class="section-lead">Uložte si obľúbené sfarbenia a majte prehľad o svojich dopytoch.</p>
+        </div>
+        <p class="local-storage-notice">
+          Toto je iba ukážkový profil bez hesla a overenia totožnosti. Údaje sa ukladajú v tomto prehliadači a nie sú súkromné ani dostupné na iných zariadeniach. Nepoužívajte citlivé údaje.
+        </p>
+        <form class="profile-login-form" id="profile-login-form">
+          <label for="profile-email">E-mail na označenie profilu
+            <input id="profile-email" name="email" type="email" autocomplete="email" placeholder="napr. anna@example.sk" required>
+          </label>
+          <button class="button" type="submit">Pokračovať do ukážkového profilu <span aria-hidden="true">→</span></button>
+          <p class="profile-status" id="profile-status" role="status" aria-live="polite"></p>
+        </form>
+
+        <section class="profile-dashboard" id="profile-dashboard" aria-labelledby="dashboard-title" hidden>
+          <div class="profile-dashboard-heading">
+            <div>
+              <p class="eyebrow">Ukážkový profil</p>
+              <h2 id="dashboard-title">Vitajte, <span id="profile-email-label"></span></h2>
+            </div>
+            <button class="button button-light" id="profile-logout" type="button">Odhlásiť sa</button>
+          </div>
+          <div class="profile-data-grid">
+            <section class="profile-data-card" aria-labelledby="favorite-colors-title">
+              <h3 id="favorite-colors-title">Obľúbené sfarbenia</h3>
+              <p class="profile-empty" id="favorites-empty">Zatiaľ nemáte uložené žiadne sfarbenia. Vyberte si ich v <a href="katalog.html">katalógu</a>.</p>
+              <ul class="profile-favorites" id="profile-favorites"></ul>
+            </section>
+            <section class="profile-data-card" aria-labelledby="profile-inquiries-title">
+              <h3 id="profile-inquiries-title">Odoslané dopyty</h3>
+              <p class="profile-empty" id="inquiries-empty">Zatiaľ tu nemáte uložené dopyty. <a href="obhliadka.html">Dohodnite si obhliadku</a>.</p>
+              <div class="profile-inquiries" id="profile-inquiries"></div>
+            </section>
+          </div>
+        </section>
+      </div>
+    </section>
+  </main>
+  <footer class="site-footer">
+    <div class="footer-inner">
+      <a class="brand footer-brand" href="index.html"><span class="brand-mark" aria-hidden="true">🦄</span><span>Magická <strong>farma</strong></span></a>
+      <p>Jednorožci s. r. o. <span aria-hidden="true">·</span> Dúhovo - Tisovec, 980 61 Rimavská Sobota <span aria-hidden="true">·</span> <a href="tel:+421909090909">0909 090 909</a> <span aria-hidden="true">·</span> S láskou a rešpektom.</p>
+      <a href="#obsah">Späť na začiatok ↑</a>
+    </div>
+  </footer>
+</body>
+</html>
