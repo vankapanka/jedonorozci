@@ -1,0 +1,91 @@
+<!doctype html>
+<html lang="sk">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="Dohodnite si nezáväzne obhliadku Magickej farmy.">
+  <meta name="theme-color" content="#fbf8ff">
+  <title>Dohodnúť obhliadku — Magická farma</title>
+  <link rel="icon" type="image/svg+xml" href="img/favicon.svg">
+  <link rel="stylesheet" href="styles.css">
+  <script src="script.js" defer></script>
+</head>
+<body>
+  <a class="skip-link" href="#obsah">Preskočiť na obsah</a>
+  <aside class="project-banner" aria-label="Upozornenie o študentskom projekte">
+    Toto je iba študentský projekt, všetko je vymyslené
+  </aside>
+  <header class="site-header">
+    <div class="header-inner">
+      <a class="brand" href="index.html" aria-label="Magická farma — domov">
+        <span class="brand-mark" aria-hidden="true">🦄</span>
+        <span>Magická <strong>farma</strong></span>
+      </a>
+      <nav class="main-nav" aria-label="Hlavná navigácia">
+        <a href="katalog.html">Katalóg</a>
+        <a href="o-nas.html">O nás</a>
+        <a href="faq.html">FAQ</a>
+      </nav>
+      <a class="button button-small header-cta" href="obhliadka.html" aria-current="page">Dohodnúť obhliadku <span aria-hidden="true">↗</span></a>
+    </div>
+  </header>
+  <main id="obsah">
+    <section class="inquiry-section" aria-labelledby="inquiry-title">
+      <div class="inquiry-wrap">
+        <div class="inquiry-copy">
+          <p class="eyebrow">Tešíme sa na vás</p>
+          <h1 id="inquiry-title">Príďte nás <em>navštíviť</em></h1>
+          <p>Vyplňte nezáväzný dopyt a navrhnite termín. Ozveme sa vám s ďalšími informáciami.</p>
+          <div class="inquiry-detail"><span aria-hidden="true">★</span><span>Obhliadky plánujeme individuálne, aby sme každej návšteve dopriali pokoj a čas.</span></div>
+        </div>
+        <form class="inquiry-form" id="inquiry-form">
+          <div class="form-row">
+            <label for="full-name">Meno a priezvisko <span aria-hidden="true">*</span>
+              <input id="full-name" name="name" autocomplete="name" placeholder="Napr. Anna Nováková" required>
+            </label>
+            <label for="email">E-mail <span aria-hidden="true">*</span>
+              <input id="email" name="email" type="email" autocomplete="email" placeholder="napr. anna@example.sk" required>
+            </label>
+          </div>
+          <div class="form-row form-row-three">
+            <label for="coat">Sfarbenie srsti
+              <select id="coat" name="coat">
+                <option value="">Vyberte sfarbenie</option>
+                <option>Perleťovo biela</option>
+                <option>Polnočná modrá</option>
+                <option>Pastelová ružová</option>
+                <option>Rád/rada sa poradím</option>
+              </select>
+            </label>
+            <label for="horn">Sfarbenie rohu
+              <select id="horn" name="horn">
+                <option value="">Vyberte sfarbenie</option>
+                <option>Trblietavý zlatý</option>
+                <option>Dúhový krištáľ</option>
+                <option>Strieborný neón</option>
+                <option>Rád/rada sa poradím</option>
+              </select>
+            </label>
+            <label for="date">Preferovaný dátum
+              <input id="date" name="date" type="date">
+            </label>
+          </div>
+          <label for="note">Poznámka
+            <textarea id="note" name="note" rows="3" placeholder="Napíšte nám, čo by ste chceli vedieť…"></textarea>
+          </label>
+          <p class="form-notice">Toto je ukážkový formulár. Zadané údaje sa neodosielajú ani neukladajú.</p>
+          <button class="button form-submit" type="submit" disabled>Odoslať dopyt <span aria-hidden="true">→</span></button>
+          <p class="form-response" id="form-response" role="status" hidden></p>
+        </form>
+      </div>
+    </section>
+  </main>
+  <footer class="site-footer">
+    <div class="footer-inner">
+      <a class="brand footer-brand" href="index.html"><span class="brand-mark" aria-hidden="true">🦄</span><span>Magická <strong>farma</strong></span></a>
+      <p>Jednorožci s. r. o. <span aria-hidden="true">·</span> Dúhovo - Tisovec, 980 61 Rimavská Sobota <span aria-hidden="true">·</span> <a href="tel:+421909090909">0909 090 909</a> <span aria-hidden="true">·</span> S láskou a rešpektom.</p>
+      <a href="#obsah">Späť na začiatok ↑</a>
+    </div>
+  </footer>
+</body>
+</html>

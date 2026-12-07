@@ -2,6 +2,21 @@ const inquiryForm = document.querySelector("#inquiry-form");
 const formResponse = document.querySelector("#form-response");
 const submitButton = inquiryForm?.querySelector('button[type="submit"]');
 
+if (inquiryForm) {
+  const inquiryParams = new URLSearchParams(window.location.search);
+  const coatSelect = inquiryForm.querySelector("#coat");
+  const hornSelect = inquiryForm.querySelector("#horn");
+
+  for (const [select, value] of [
+    [coatSelect, inquiryParams.get("coat")],
+    [hornSelect, inquiryParams.get("horn")],
+  ]) {
+    if (select && value && [...select.options].some((option) => option.value === value)) {
+      select.value = value;
+    }
+  }
+}
+
 if (inquiryForm && formResponse && submitButton) {
   submitButton.disabled = false;
 
@@ -126,14 +141,10 @@ quizDialog?.addEventListener("click", (event) => {
 quizBack?.addEventListener("click", () => showQuizQuestion(Math.max(0, quizIndex - 1)));
 
 function openSelectedProfileInInquiry(profile) {
-  const coatSelect = document.querySelector("#coat");
-  const hornSelect = document.querySelector("#horn");
-  coatSelect.value = profile.coat;
-  hornSelect.value = profile.horn;
-
-  quizDialog?.close();
-  document.querySelector("#obhliadka")?.scrollIntoView({ behavior: "smooth", block: "start" });
-  window.setTimeout(() => document.querySelector("#full-name")?.focus(), 500);
+  const inquiryUrl = new URL("obhliadka.html", window.location.href);
+  inquiryUrl.searchParams.set("coat", profile.coat);
+  inquiryUrl.searchParams.set("horn", profile.horn);
+  window.location.href = inquiryUrl;
 }
 
 quizNext?.addEventListener("click", () => {
